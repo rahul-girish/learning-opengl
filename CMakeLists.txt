@@ -39,3 +39,14 @@ target_link_libraries(3_big_dipper
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(4_sierpinski_gasket
+    4_sierpinski_gasket.cpp
+)
+
+target_link_libraries(4_sierpinski_gasket
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
