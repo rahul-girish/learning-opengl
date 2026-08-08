@@ -28,3 +28,14 @@ target_link_libraries(2_drawing_dots
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(3_big_dipper
+    3_big_dipper.cpp
+)
+
+target_link_libraries(3_big_dipper
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
