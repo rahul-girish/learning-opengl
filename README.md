@@ -49,3 +49,5 @@ or build a specific executable
 ```
 cmake --build build --target target_name
 ```
+
+`target_name` is just the file name in my case.

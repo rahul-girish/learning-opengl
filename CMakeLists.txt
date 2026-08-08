@@ -17,3 +17,14 @@ target_link_libraries(1_basic_window
     GLUT::GLUT
     OpenGL::GL
 )
+
+add_executable(2_drawing_dots
+    2_drawing_dots.cpp
+)
+
+target_link_libraries(2_drawing_dots
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
