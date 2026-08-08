@@ -4,3 +4,6 @@
 # executable files
 *.exe
 *.out
+
+# build directory
+build/
