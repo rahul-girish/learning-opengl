@@ -61,3 +61,14 @@ target_link_libraries(5_plotting
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(6_line_graphs
+    6_line_graphs.cpp
+)
+
+target_link_libraries(6_line_graphs
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
