@@ -50,3 +50,14 @@ target_link_libraries(4_sierpinski_gasket
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(5_plotting
+    5_plotting.cpp
+)
+
+target_link_libraries(5_plotting
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
