@@ -72,3 +72,14 @@ target_link_libraries(6_line_graphs
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(7_dino
+    7_dino.cpp
+)
+
+target_link_libraries(7_dino
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
