@@ -106,3 +106,13 @@ target_link_libraries(9_aligned_rectangles
     OpenGL::GLU
 )
 
+add_executable(10_mouse_interaction
+    10_mouse_interaction.cpp
+)
+
+target_link_libraries(10_mouse_interaction
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
