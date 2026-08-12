@@ -95,3 +95,14 @@ target_link_libraries(8_moveto_and_lineto
     OpenGL::GLU
 )
 
+add_executable(9_aligned_rectangles
+    9_aligned_rectangles.cpp
+)
+
+target_link_libraries(9_aligned_rectangles
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
+
