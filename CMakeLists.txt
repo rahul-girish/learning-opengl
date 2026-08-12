@@ -83,3 +83,15 @@ target_link_libraries(7_dino
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(8_moveto_and_lineto
+    8_moveto_and_lineto.cpp
+)
+
+target_link_libraries(8_moveto_and_lineto
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
+
