@@ -8,98 +8,98 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 find_package(OpenGL REQUIRED)
 find_package(GLUT REQUIRED)
 
-add_executable(1_basic_window
-    1_basic_window.cpp
+add_executable(01_basic_window
+    01_basic_window.cpp
 )
 
-target_link_libraries(1_basic_window
+target_link_libraries(01_basic_window
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
 )
 
-add_executable(2_drawing_dots
-    2_drawing_dots.cpp
+add_executable(02_drawing_dots
+    02_drawing_dots.cpp
 )
 
-target_link_libraries(2_drawing_dots
-    PRIVATE
-    GLUT::GLUT
-    OpenGL::GL
-    OpenGL::GLU
-)
-
-add_executable(3_big_dipper
-    3_big_dipper.cpp
-)
-
-target_link_libraries(3_big_dipper
+target_link_libraries(02_drawing_dots
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
     OpenGL::GLU
 )
 
-add_executable(4_sierpinski_gasket
-    4_sierpinski_gasket.cpp
+add_executable(03_big_dipper
+    03_big_dipper.cpp
 )
 
-target_link_libraries(4_sierpinski_gasket
+target_link_libraries(03_big_dipper
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
     OpenGL::GLU
 )
 
-add_executable(5_plotting
-    5_plotting.cpp
+add_executable(04_sierpinski_gasket
+    04_sierpinski_gasket.cpp
 )
 
-target_link_libraries(5_plotting
+target_link_libraries(04_sierpinski_gasket
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
     OpenGL::GLU
 )
 
-add_executable(6_line_graphs
-    6_line_graphs.cpp
+add_executable(05_plotting
+    05_plotting.cpp
 )
 
-target_link_libraries(6_line_graphs
+target_link_libraries(05_plotting
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
     OpenGL::GLU
 )
 
-add_executable(7_dino
-    7_dino.cpp
+add_executable(06_line_graphs
+    06_line_graphs.cpp
 )
 
-target_link_libraries(7_dino
+target_link_libraries(06_line_graphs
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
     OpenGL::GLU
 )
 
-add_executable(8_moveto_and_lineto
-    8_moveto_and_lineto.cpp
+add_executable(07_dino
+    07_dino.cpp
 )
 
-target_link_libraries(8_moveto_and_lineto
+target_link_libraries(07_dino
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
     OpenGL::GLU
 )
 
-add_executable(9_aligned_rectangles
-    9_aligned_rectangles.cpp
+add_executable(08_moveto_and_lineto
+    08_moveto_and_lineto.cpp
 )
 
-target_link_libraries(9_aligned_rectangles
+target_link_libraries(08_moveto_and_lineto
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
+
+add_executable(09_aligned_rectangles
+    09_aligned_rectangles.cpp
+)
+
+target_link_libraries(09_aligned_rectangles
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
@@ -111,6 +111,17 @@ add_executable(10_mouse_interaction
 )
 
 target_link_libraries(10_mouse_interaction
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
+
+add_executable(11_rubber_rectangles
+    11_rubber_rectangles.cpp
+)
+
+target_link_libraries(11_rubber_rectangles
     PRIVATE
     GLUT::GLUT
     OpenGL::GL
