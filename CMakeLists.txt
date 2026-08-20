@@ -127,3 +127,14 @@ target_link_libraries(11_rubber_rectangles
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(12_keyboard_and_menus
+    12_keyboard_and_menus.cpp
+)
+
+target_link_libraries(12_keyboard_and_menus
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
