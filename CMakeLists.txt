@@ -138,3 +138,14 @@ target_link_libraries(12_keyboard_and_menus
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(13_pseudorandomness
+    13_pseudorandomness.cpp
+)
+
+target_link_libraries(13_pseudorandomness
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
