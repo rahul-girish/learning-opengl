@@ -149,3 +149,36 @@ target_link_libraries(13_pseudorandomness
     OpenGL::GL
     OpenGL::GLU
 )
+
+add_executable(14_viewports
+    14_viewports.cpp
+)
+
+target_link_libraries(14_viewports
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
+
+add_executable(15_dinos
+    15_dinos.cpp
+)
+
+target_link_libraries(15_dinos
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
+
+add_executable(16_hex_swirl
+    16_hex_swirl.cpp
+)
+
+target_link_libraries(16_hex_swirl
+    PRIVATE
+    GLUT::GLUT
+    OpenGL::GL
+    OpenGL::GLU
+)
